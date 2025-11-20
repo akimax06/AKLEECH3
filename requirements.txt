@@ -21,7 +21,6 @@ git+https://github.com/zevtyardt/lk21.git
 httpx
 langcodes[data]
 lxml
-lk21
 motor
 mutagen
 markdown
