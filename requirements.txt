@@ -39,6 +39,8 @@ speedtest-cli
 telegraph
 tenacity
 tgcrypto
+uv
+uvloop==0.17.0
 xattr
 yt-dlp[default,curl-cffi]
 pytz
