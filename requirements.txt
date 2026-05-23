@@ -29,6 +29,7 @@ psutil
 pybase64
 pycountry
 pymongo
+pymediainfo==5.1.0
 pyrofork==2.2.11
 python-dotenv
 python-magic
